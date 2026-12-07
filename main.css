@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8edf3;
+    padding: 30px;
+    color: #333;
+}
+
+
+.cv {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    display: flex;
+
+    min-height: 900px;
+    box-shadow: 0 5px 20px #aaa;
+}
+
+
+.sidebar {
+    width: 35%;
+    background: #102b46;
+    color: white;
+    padding: 30px 22px;
+}
+
+.sidebar h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.sidebar h3 {
+    color: #38c6c8;
+    border-bottom: 2px solid #38c6c8;
+    padding-bottom: 8px;
+
+    margin: 30px 0 15px;
+}
+
+.sidebar p,
+.sidebar li {
+    font-size: 14px;
+    line-height: 2;
+}
+
+.sidebar ul {
+    padding-left: 20px;
+}
+
+
+.content {
+    width: 65%;
+    padding: 40px 30px;
+}
+
+
+.header h1 {
+
+    color: #102b46;
+    font-size: 34px;
+}
+
+.header h2 {
+    color: #159caa;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Sections */
+.section {
+    margin-top: 35px;
+}
+
+.section h3 {
+    color: #102b46;
+    border-bottom: 2px solid #159caa;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+
+.section p,
+.section li {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.section ul {
+    padding-left: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .cv {
+        flex-direction: column;
+    }
+
+
+    .sidebar,
+    .content {
+        width: 100%;
+    }
+}
+
+/* Print */
+@media print {
+
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .cv {
+        box-shadow: none;
+    }
+}
